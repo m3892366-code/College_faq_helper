@@ -1,0 +1,45 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>College FAQ Helper</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+<main>
+    <div class="college-image">
+    <img src="{{ url_for('static', filename='college.png') }}"
+         alt="College Illustration">
+</div>
+
+<h1>College FAQ Helper</h1>
+
+    <form method="post">
+        <label for="question">Your question</label>
+        <input id="question" name="question"
+               value="{{ question }}" autofocus>
+       
+<button type="submit" class="ask-button">
+    <img src="{{ url_for('static', filename='askicon.png') }}"
+         alt="Question and answer">
+    <span>Ask Question</span>
+</button>
+
+    </form>
+
+    
+{% if question %}
+<section class="reply">
+    <h3>You asked:</h3>
+    <p>{{ question }}</p>
+
+    <h3>Answer:</h3>
+    <p>{{ answer }}</p>
+</section>
+{% endif %}
+
+</main>
+</body>
+</html>
