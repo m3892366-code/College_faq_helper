@@ -18,13 +18,17 @@
 
     <form method="post">
         <label for="question">Your question</label>
-        <input id="question" name="question"
-               value="{{ question }}" autofocus>
+        <input
+    id="question"
+    name="question"
+    value="{{ question }}"
+    placeholder="Ask anything about your college..."
+    required
+    autofocus
+>
        
-<button type="submit" class="ask-button">
-    <img src="{{ url_for('static', filename='askicon.png') }}"
-         alt="Question and answer">
-    <span>Ask Question</span>
+<button type="reset" class="clear-button">
+    Clear
 </button>
 
     </form>
@@ -32,14 +36,19 @@
     
 {% if question %}
 <section class="reply">
-    <h3>You asked:</h3>
-    <p>{{ question }}</p>
 
-    <h3>Answer:</h3>
-    <p>{{ answer }}</p>
+    <div class="question-box">
+        <h3>Your Question</h3>
+        <p>{{ question }}</p>
+    </div>
+
+    <div class="answer-box">
+        <h3>Answer</h3>
+        <p>{{ answer }}</p>
+    </div>
+
 </section>
 {% endif %}
-
 </main>
 </body>
 </html>

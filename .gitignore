@@ -1,6 +1,15 @@
-
+# Python virtual environment
 .venv/
+
+# Python cache files
 __pycache__/
+*.pyc
+
+# Test cache
 .pytest_cache/
+
+# Secret API keys
 .env
+
+# Personal study plan
 study_plan.txt

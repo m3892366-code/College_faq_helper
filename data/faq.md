@@ -28,8 +28,6 @@ Visitors may meet students in the visitor room from 4:00 pm to 6:00 pm on weeken
 ## Bonafide certificate
 Request a bonafide certificate at the college office.
 It is ready in two working days.
-print("\nAll FAQ Answers:")
-
-for section in sections:
-    print("\nQuestion:", section["title"])
-    print("Answer:", section["text"])
+## Bonafide certificate
+Request a bonafide certificate at the college office.
+It is ready in two working days.
