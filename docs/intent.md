@@ -20,5 +20,5 @@ Login, student records, fee payment, voice and regional languages.
 ## Limits
 Free tools only. No personal data. Approved FAQ text only.
 
-Approved by: Shanmuga Priya
+Approved by: Mrs.M.Shanmuga Priya
 Date: 28-12-2026
